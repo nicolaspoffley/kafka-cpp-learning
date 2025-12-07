@@ -1,0 +1,27 @@
+# Build outputs
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.o
+*.obj
+*.lo
+*.la
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.log
+
+# Local binaries
+producer
+consumer
+*.dSYM/
+
+# Tooling/IDE
+.vscode/
+.idea/
